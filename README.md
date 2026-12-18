@@ -24,10 +24,9 @@
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
-<a href="https://github.com/santhosh07072007-pixel" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="santhosh07072007-pixel" height="30" width="40" /></a>
-<a href="https://www.linkedin.com/in/santhosh-g-453a9b328/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Santhosh G" height="30" width="40" /></a>
-<a href="https://www.instagram.com/_santhosh_g_07/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="_santhosh_g_07" height="30" width="40" /></a>
-<a href="https://leetcode.com/u/santhosh_07_g/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="santhosh_07_g" height="30" width="40" /></a>
+<a href="https://github.com/svprazan-create" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="prazan sv" height="30" width="40" /></a>
+<a href="https://www.linkedin.com/in/prazan-sv-17059032b/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="Santhosh G" height="30" width="40" /></a>
+<a href="https://leetcode.com/u/FVeWJE8SWP/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="santhosh_07_g" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
